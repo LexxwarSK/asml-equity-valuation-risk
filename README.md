@@ -3,7 +3,7 @@
 Equity research and market-risk analysis of **ASML Holding** (Euronext Amsterdam: ASML), the sole maker of EUV lithography machines used to produce the most advanced AI chips.
 
 **Interactive report (rotate the 3D charts, hover for values):** https://lexxwarsk.github.io/asml-equity-valuation-risk/
-**Live dashboard with sliders:** _add your Streamlit link_
+**Live dashboard with sliders:** https://asml-valuation-risk.streamlit.app
 
 The images below are static previews. Every chart is interactive in the report and the dashboard.
 
