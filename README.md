@@ -5,6 +5,8 @@ Equity research and market-risk analysis of **ASML Holding** (Euronext Amsterdam
 **Interactive report (rotate the 3D charts, hover for values):** https://lexxwarsk.github.io/asml-equity-valuation-risk/
 **Live dashboard with sliders:** https://asml-valuation-risk.streamlit.app
 
+**Excel DCF model with live formulas:** [`excel/ASML_DCF_Model.xlsx`](excel/ASML_DCF_Model.xlsx) (change WACC, growth or scenario and the target price updates).
+
 The images below are static previews. Every chart is interactive in the report and the dashboard.
 
 > **Question:** Does ASML's share price already reflect the AI-driven demand boom, and how much value is at risk from tighter China export controls?
@@ -87,6 +89,7 @@ src/montecarlo.py    price-path simulation and 3D density surface
 src/analysis.py      runs everything (shared by report and dashboard)
 src/report.py        CSV tables, PNG charts, summary.json
 app.py               Streamlit dashboard
+excel/               formula-driven DCF workbook and the script that builds it
 tests/               unit tests
 ```
 
